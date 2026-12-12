@@ -1,0 +1,41 @@
+# Publishes ONLY the bot's data files (kb.json, config.json, auth.json) to GitHub Pages, after checking they are
+# valid JSON and small. Anything else committed to this repo is never served from github.io (same-origin safety).
+# The client's key (fine-grained token, Contents only) cannot change this workflow file.
+name: publish-bot-data
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect + validate data files
+        run: |
+          mkdir -p _site
+          for f in kb.json config.json auth.json; do
+            if [ -f "$f" ]; then
+              size=$(stat -c %s "$f")
+              if [ "$size" -gt 1048576 ]; then echo "$f too large"; exit 1; fi
+              jq -e 'type == "object"' "$f" > /dev/null
+              cp "$f" _site/
+            fi
+          done
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

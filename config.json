@@ -1,0 +1,66 @@
+{
+ "botName": {
+  "fa": "دستیار فروشگاه نمونه",
+  "en": "Sample Shop assistant"
+ },
+ "subtitle": {
+  "fa": "همیشه آنلاین · پاسخ فوری",
+  "en": "Always online · instant answers"
+ },
+ "greeting": {
+  "fa": "سلام! 👋 من دستیار پشتیبانی هستم. سؤال‌تان را بنویسید.",
+  "en": "Hi! 👋 I'm the support assistant. Type your question."
+ },
+ "placeholder": {
+  "fa": "سؤال خود را بنویسید…",
+  "en": "Type your question…"
+ },
+ "fallback": {
+  "fa": "متأسفم، پاسخ دقیق این سؤال را پیدا نکردم 🙏 لطفاً کوتاه‌تر بپرسید یا با ما تماس بگیرید:",
+  "en": "Sorry, I couldn't find an exact answer 🙏 Try rephrasing, or contact us:"
+ },
+ "suggestTitle": {
+  "fa": "منظورتان یکی از این‌هاست؟",
+  "en": "Did you mean one of these?"
+ },
+ "teaser": {
+  "fa": "سؤالی دارید؟ همین الان بپرسید 💬",
+  "en": "Questions? Ask me now 💬"
+ },
+ "quickReplies": {
+  "fa": [
+   "هزینه ارسال چقدره؟",
+   "پرداخت در محل دارید؟",
+   "شرایط مرجوعی"
+  ],
+  "en": [
+   "Shipping cost?",
+   "Return policy"
+  ]
+ },
+ "colors": {
+  "primary": "#5B3DF5",
+  "primaryDark": "#3F25C9",
+  "accent": "#FF7A59",
+  "background": "#F6F5FB",
+  "text": "#1C1B29"
+ },
+ "logo": "",
+ "position": "right",
+ "language": "auto",
+ "contact": {
+  "phone": "+989306598875",
+  "whatsapp": "",
+  "telegram": "",
+  "email": "yeganehemad8@gmail.com"
+ },
+ "inactiveMode": "message",
+ "threshold": 0.42,
+ "poweredBy": true,
+ "name": "فروشگاه نمونه",
+ "site": "",
+ "meta": {
+  "rev": "2026-12-12T12:44:57.591Z",
+  "updated": "2026-12-12T12:44:57.591Z"
+ }
+}
